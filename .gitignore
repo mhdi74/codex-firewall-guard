@@ -1,0 +1,4 @@
+*.log
+install-result.txt
+.DS_Store
+Thumbs.db
